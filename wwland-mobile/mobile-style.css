@@ -1,0 +1,1264 @@
+/* ==========================================================================
+   WORKWISE.AI MOBILE OVERRIDES
+   ========================================================================== */
+
+/* ── Layout Overrides ── */
+aside.sidebar {
+    display: none !important;
+}
+
+.main-content, .main {
+    margin-left: 0 !important;
+    padding-top: 70px !important;
+    padding-bottom: 84px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: calc(100vh - 70px) !important;
+    box-sizing: border-box !important;
+}
+
+/* ── Header Adjustments ── */
+.header {
+    padding: 0 16px !important;
+}
+.user-info, .profile-info, .profile-chevron {
+    display: none !important;
+}
+.header-right {
+    gap: 8px !important;
+}
+.user-profile, .profile-cluster {
+    padding: 4px !important;
+}
+
+/* ── Bottom Navigation Bar ── */
+.mobile-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid #E5E7EB;
+    z-index: 9999;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 8px;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.mobile-nav-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #6B7280;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex: 1;
+    height: 100%;
+    transition: color 0.15s ease;
+}
+
+.mobile-nav-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+    transition: transform 0.15s ease;
+}
+
+.mobile-nav-btn:active svg {
+    transform: scale(0.9);
+}
+
+.mobile-nav-btn.active {
+    color: #5B13EC;
+}
+
+/* Fix main layout heights for pages using full viewports */
+body.mobile-viewport-locked {
+    overflow: hidden !important;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+/* ==========================================================================
+   CAROUSEL & HERO OVERRIDES FOR INDEX.HTML (MOBILE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Hero Typography */
+    .title-gradient, .title-dark {
+        font-size: 38px !important;
+        letter-spacing: -1px !important;
+        line-height: 1.2 !important;
+    }
+    .hero-sub {
+        font-size: 14px !important;
+        margin-bottom: 24px !important;
+        line-height: 1.5 !important;
+        padding: 0 16px !important;
+    }
+    .hero-section {
+        padding: 40px 16px 20px !important;
+    }
+
+    /* Chat Search Box */
+    .chat-box {
+        width: 100% !important;
+        max-width: calc(100% - 32px) !important;
+        padding: 12px 14px !important;
+        border-radius: 18px !important;
+    }
+    .chat-ph {
+        font-size: 14px !important;
+    }
+    .send-btn {
+        width: 44px !important;
+        height: 76px !important;
+        right: 6px !important;
+        top: 6px !important;
+        border-radius: 16px !important;
+    }
+    .send-btn svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+    .hero-badge {
+        margin-bottom: 16px !important;
+    }
+
+    /* Carousel Overrides */
+    .agents-section {
+        padding: 24px 0 40px !important;
+    }
+    .agents-header {
+        padding: 0 20px !important;
+        margin-bottom: 24px !important;
+    }
+    .carousel-outer {
+        position: relative !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: 340px !important;
+        overflow: visible !important;
+        width: 100% !important;
+    }
+    .carousel-stage {
+        position: relative !important;
+        width: 100% !important;
+        height: 100% !important;
+        display: block !important;
+        overflow: visible !important;
+    }
+    
+    .agent-card {
+        position: absolute !important;
+        top: 50% !important;
+        left: 50% !important;
+        width: 250px !important;
+        height: auto !important;
+        border-radius: 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 0 0 16px !important;
+        overflow: visible !important;
+        box-sizing: border-box !important;
+        margin: 0 !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+        border: 1px solid #E2E8F0 !important;
+    }
+    
+    .card-body {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 4px !important;
+        padding: 0 16px !important;
+        box-sizing: border-box !important;
+    }
+
+    .card-name {
+        font-size: 15px !important;
+        line-height: 1.2 !important;
+    }
+    .card-tag {
+        padding: 2px 8px !important;
+        font-size: 8px !important;
+        letter-spacing: 0.5px !important;
+    }
+    .card-desc {
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+        max-width: 220px !important;
+        margin-bottom: 4px !important;
+    }
+    .card-list {
+        padding: 4px 0 !important;
+        background: transparent !important;
+        border: none !important;
+        gap: 4px !important;
+    }
+    .card-list li {
+        font-size: 9.5px !important;
+        gap: 6px !important;
+    }
+    
+    /* 3D scale position overrides for mobile */
+    .agent-card.pos-left {
+        transform: translate(-50%, -50%) translateX(-115px) scale(0.8) !important;
+        opacity: 0.55 !important;
+        z-index: 1 !important;
+        pointer-events: auto !important;
+    }
+    .agent-card.pos-right {
+        transform: translate(-50%, -50%) translateX(115px) scale(0.8) !important;
+        opacity: 0.55 !important;
+        z-index: 1 !important;
+        pointer-events: auto !important;
+    }
+    .agent-card.pos-center {
+        transform: translate(-50%, -50%) translateX(0) scale(1) !important;
+        opacity: 1 !important;
+        z-index: 10 !important;
+        pointer-events: auto !important;
+        border-color: rgba(91, 19, 236, .2) !important;
+        box-shadow: 0 16px 36px -8px rgba(91, 19, 236, .18), 0 4px 12px -2px rgba(91, 19, 236, .1) !important;
+    }
+    .agent-card.pos-far-left {
+        transform: translate(-50%, -50%) translateX(-240px) scale(0.7) !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        z-index: 0 !important;
+    }
+    .agent-card.pos-far-right {
+        transform: translate(-50%, -50%) translateX(240px) scale(0.7) !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        z-index: 0 !important;
+    }
+    
+    .carousel-btn {
+        display: none !important;
+    }
+    
+    .card-cta {
+        display: none !important;
+        width: 100% !important;
+        height: 36px !important;
+        margin-top: 12px !important;
+        font-size: 11.5px !important;
+        border-radius: 8px !important;
+        opacity: 1 !important;
+        transform: none !important;
+        position: relative !important;
+    }
+    .agent-card.pos-center .card-cta {
+        display: block !important;
+    }
+    
+    .avatar-stage {
+        position: relative !important;
+        width: 90px !important;
+        height: 90px !important;
+        margin-top: 16px !important;
+        margin-bottom: 4px !important;
+        transform: translateY(0) scale(0.9) !important;
+        filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.06)) !important;
+    }
+    
+    .agent-card.pos-left .avatar-stage,
+    .agent-card.pos-right .avatar-stage {
+        width: 70px !important;
+        height: 70px !important;
+        margin-top: 12px !important;
+        transform: translateY(0) scale(0.8) !important;
+    }
+    
+    .agent-card.pos-center .avatar-stage {
+        width: 130px !important;
+        height: 130px !important;
+        margin-top: -45px !important;
+        transform: translateY(0) scale(1) !important;
+        filter: drop-shadow(0 12px 18px rgba(91, 19, 236, .22)) drop-shadow(0 3px 8px rgba(0, 0, 0, .12)) !important;
+    }
+    
+    .dots {
+        display: flex !important;
+        justify-content: center !important;
+        gap: 6px !important;
+        margin-top: 16px !important;
+    }
+}
+
+/* ==========================================================================
+   AGENTS PAGE OVERRIDES (MOBILE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .agents-page {
+        padding-top: 20px !important;
+        padding-bottom: 84px !important;
+    }
+    .agents-page-hero {
+        padding: 40px 16px 20px !important;
+    }
+    .aph-title-dark,
+    .aph-title-gradient {
+        font-size: 36px !important;
+        letter-spacing: -1px !important;
+        line-height: 1.1 !important;
+    }
+    .aph-sub {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+        padding: 0 16px !important;
+    }
+    .agent-group {
+        padding: 0 20px !important;
+        margin-bottom: 32px !important;
+    }
+    .agent-group--slider {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+    .agent-group--slider .ag-header {
+        margin-left: 0 !important;
+    }
+    .ag-header {
+        margin-bottom: 16px !important;
+    }
+    .acard-slider-wrap {
+        overflow: visible !important;
+    }
+    /* Convert horizontal slider to responsive scrolling track on mobile */
+    .acard-slider {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 16px !important;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory !important;
+        -webkit-overflow-scrolling: touch;
+        padding: 12px 0 24px 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        scroll-padding-left: 0px !important;
+        scrollbar-width: none;
+    }
+    .acard-slider::-webkit-scrollbar {
+        display: none !important;
+    }
+    .acard-slider > .acard {
+        flex: 0 0 260px !important;
+        scroll-snap-align: start !important;
+    }
+    /* Restyle regular flex row into a wrapping grid or a scroll slider on mobile */
+    .acard-row {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory !important;
+        -webkit-overflow-scrolling: touch;
+        gap: 16px !important;
+        padding: 12px 0 24px 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        scrollbar-width: none;
+    }
+    .acard-row::-webkit-scrollbar {
+        display: none !important;
+    }
+    .acard-row > .acard {
+        flex: 0 0 260px !important;
+        scroll-snap-align: start !important;
+    }
+    
+    /* Hide desktop slide arrow buttons */
+    .aslider-btn {
+        display: none !important;
+    }
+
+    /* Floating HR Toggle adjustment */
+    .sticky-toggle-wrap {
+        top: 86px !important;
+        right: 16px !important;
+    }
+
+    /* Modal styling for mobile */
+    .explore-overlay {
+        padding: 16px !important;
+    }
+    .explore-modal {
+        width: 100% !important;
+        max-width: 400px !important;
+        border-radius: 20px !important;
+    }
+    .em-hero {
+        padding: 24px 20px 16px !important;
+    }
+    .em-avatar {
+        width: 70px !important;
+        height: 70px !important;
+    }
+    .em-options {
+        grid-template-columns: 1fr !important;
+        padding: 16px 20px !important;
+        gap: 12px !important;
+    }
+    .em-option {
+        padding: 14px 16px !important;
+    }
+}
+
+/* ==========================================================================
+   CHAT PAGE OVERRIDES (MOBILE VIEW SWITCHER)
+   ========================================================================== */
+.mobile-chat-header {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .chat-layout {
+        position: relative !important;
+        width: 100% !important;
+        margin-left: 0 !important;
+        height: calc(100vh - 56px - 60px) !important; /* Adjust for header and bottom nav */
+        margin-top: 56px !important;
+        overflow: hidden !important;
+    }
+
+    .icon-sidebar {
+        display: none !important;
+    }
+
+    .recent-sidebar {
+        width: 82% !important;
+        max-width: 320px !important;
+        height: calc(100vh - 56px - 60px) !important;
+        position: fixed !important;
+        top: 56px !important;
+        left: 0 !important;
+        transform: translateX(-100%);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        z-index: 901 !important;
+        background: #FFFFFF !important;
+        border-right: 1px solid #F1F5F9 !important;
+        box-shadow: none !important;
+        overflow-y: auto !important;
+    }
+
+    .main-container {
+        width: 100% !important;
+        height: 100% !important;
+        position: relative !important;
+        transform: translateX(0) !important;
+        z-index: 20 !important;
+        background: #FFFFFF !important;
+        display: flex !important;
+        flex-direction: column !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    /* Active view switcher toggled state */
+    .chat-layout.drawer-open .recent-sidebar {
+        transform: translateX(0) !important;
+        box-shadow: 6px 0 24px rgba(0,0,0,0.10) !important;
+    }
+
+    /* Mobile Chat Header bar */
+    .mobile-chat-header {
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        padding: 0 16px !important;
+        height: 44px !important;
+        min-height: 44px !important;
+        border-bottom: 1px solid #E2E8F0 !important;
+        background: #FFFFFF !important;
+        width: 100% !important;
+        flex-shrink: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .mobile-back-btn {
+        display: flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        background: none !important;
+        border: none !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        color: #5B13EC !important;
+        cursor: pointer !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        height: 100% !important;
+        font-family: inherit !important;
+        line-height: 1 !important;
+    }
+
+    .mobile-chat-title {
+        font-size: 15px !important;
+        font-weight: 700 !important;
+        color: #0F172B !important;
+    }
+
+    /* Empty state overrides */
+    .empty-state {
+        padding: 40px 20px 20px !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        height: 100% !important;
+        overflow-y: auto !important;
+        box-sizing: border-box !important;
+    }
+
+    .master-agent-wrap {
+        width: 100px !important;
+        height: 100px !important;
+    }
+
+    .master-agent-avatar {
+        width: 80px !important;
+        height: 80px !important;
+    }
+
+    .es-greeting {
+        font-size: 28px !important;
+        margin-top: 12px !important;
+    }
+
+    .es-sub {
+        font-size: 13px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .snowflake-banner {
+        display: none !important;
+    }
+
+    .prompt-pills-row {
+        gap: 8px !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        max-width: 100% !important;
+    }
+
+    .prompt-pill {
+        padding: 8px 12px !important;
+        font-size: 11px !important;
+        margin: 0 !important;
+    }
+
+    .chat-footer {
+        margin-top: 20px !important;
+        font-size: 11px !important;
+    }
+
+    /* Active chat feed overrides */
+    .chat-feed-view {
+        height: calc(100% - 45px) !important; /* height minus back header */
+        display: none;
+        flex-direction: column !important;
+        box-sizing: border-box !important;
+        position: relative !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .orch-view {
+        padding: 24px 16px !important;
+        text-align: center !important;
+    }
+
+    .response-view {
+        padding: 14px 10px 90px !important;
+        box-sizing: border-box !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        flex: 1 !important;
+        min-height: 0 !important;
+        width: 100% !important;
+    }
+
+    .sticky-input-container {
+        position: absolute !important;
+        bottom: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        padding: 12px 16px !important;
+        background: linear-gradient(to top, #fff 70%, rgba(255,255,255,0)) !important;
+        border: none !important;
+        z-index: 30 !important;
+        box-sizing: border-box !important;
+    }
+
+    .slim-sticky-input {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.08) !important;
+        border: 1px solid #E2E8F0 !important;
+        background: #fff !important;
+        border-radius: 14px !important;
+        padding: 6px 10px !important;
+    }
+
+    .ssi-field {
+        font-size: 13px !important;
+        padding: 8px 4px !important;
+    }
+
+    /* Job Card and next steps overrides */
+    .job-card {
+        padding: 0 !important;
+        border-radius: 16px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+    }
+
+    .jc-header {
+        padding: 12px 14px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 8px !important;
+    }
+
+    .jc-body {
+        padding: 12px 14px !important;
+        font-size: 13px !important;
+    }
+
+    .jc-competencies {
+        padding: 0 14px 14px !important;
+    }
+
+    .create-agent-pill {
+        font-size: 11px !important;
+        padding: 4px 10px !important;
+        gap: 4px !important;
+    }
+
+    .create-agent-pill svg {
+        width: 11px !important;
+        height: 11px !important;
+    }
+
+    .jc-title {
+        font-size: 17px !important;
+        line-height: 1.3 !important;
+    }
+
+    .jc-meta {
+        flex-wrap: wrap !important;
+        font-size: 10.5px !important;
+        gap: 6px 4px !important;
+    }
+
+    .jc-tags {
+        flex-wrap: wrap !important;
+        gap: 6px !important;
+    }
+
+    .action-cards-grid {
+        grid-template-columns: 1fr !important;
+        gap: 8px !important;
+        padding: 12px 0 0 !important;
+    }
+
+    .ac-card {
+        padding: 10px 12px !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 12px !important;
+        text-align: left !important;
+    }
+
+    .ac-card .ac-desc {
+        display: none !important; /* Hide description for brevity on mobile */
+    }
+
+    .ac-card .ac-title {
+        margin: 0 !important;
+        font-size: 13px !important;
+    }
+
+    .ac-icon {
+        margin: 0 !important;
+        width: 32px !important;
+        height: 32px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .user-msg-row {
+        gap: 8px !important;
+        margin-bottom: 16px !important;
+        width: 100% !important;
+    }
+
+    .user-msg-bubble {
+        padding: 10px 14px !important;
+        font-size: 13px !important;
+        max-width: 82% !important;
+        line-height: 1.55 !important;
+    }
+
+    .user-avatar-small {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 11px !important;
+    }
+
+    .response-row {
+        gap: 8px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Show agents in a horizontal strip above the card on mobile */
+    .agent-overlap-group {
+        flex-direction: row !important;
+        width: auto !important;
+        margin-bottom: 0 !important;
+        padding-left: 0 !important;
+        gap: 0 !important;
+    }
+
+    .agent-circle {
+        width: 32px !important;
+        height: 32px !important;
+        margin-bottom: 0 !important;
+        margin-right: -10px !important;
+        border: 2px solid #fff !important;
+    }
+
+    /* Last agent gets no negative margin */
+    .agent-circle:last-child {
+        margin-right: 0 !important;
+    }
+}
+
+/* ==========================================================================
+   TALENTATLAS PAGE OVERRIDES (MOBILE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .main {
+        margin-left: 0 !important;
+        margin-top: 56px !important;
+        height: auto !important;
+        min-height: calc(100vh - 56px - 60px) !important;
+        padding: 20px 16px 80px !important;
+        overflow-y: auto !important;
+        display: block !important;
+    }
+
+    .content-area {
+        width: 100% !important;
+    }
+
+    .agent-hero {
+        margin-bottom: 0 !important;
+    }
+
+    .agent-avatar-wrap {
+        width: 100px !important;
+        height: 110px !important;
+    }
+
+    .agent-name {
+        font-size: 17px !important;
+    }
+
+    .role-pill {
+        font-size: 9px !important;
+        padding: 2px 10px !important;
+    }
+
+    .chat-card {
+        width: 100% !important;
+        margin-top: 16px !important;
+        padding-bottom: 20px !important;
+        border-radius: 20px !important;
+    }
+
+    .heading-group {
+        padding: 20px 16px 12px !important;
+    }
+
+    .heading-main {
+        font-size: 20px !important;
+        line-height: 1.3 !important;
+        letter-spacing: -0.5px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .heading-sub {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+    }
+
+    /* Horizontal align send btn on mobile */
+    .input-box {
+        width: 100% !important;
+        max-width: calc(100% - 24px) !important;
+        padding: 8px 8px 8px 16px !important;
+        border-radius: 20px !important;
+        margin-bottom: 16px !important;
+        flex-direction: row !important;
+        align-items: center !important;
+    }
+
+    .input-field {
+        font-size: 14px !important;
+        line-height: 20px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .send-btn {
+        min-height: 40px !important;
+        width: 40px !important;
+        height: 40px !important;
+        border-radius: 12px !important;
+        align-self: center !important;
+        box-shadow: 0 4px 10px rgba(91, 19, 236, 0.2) !important;
+    }
+
+    .send-btn svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    .chip-row {
+        padding: 0 12px !important;
+        gap: 8px !important;
+    }
+
+    .chip {
+        padding: 6px 12px !important;
+        font-size: 11px !important;
+        border-radius: 10px !important;
+    }
+
+    .capabilities {
+        width: 100% !important;
+        margin-top: 20px !important;
+    }
+
+    .cap-header {
+        margin-bottom: 12px !important;
+    }
+
+    .cap-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 10px !important;
+    }
+
+    .cap-card {
+        padding: 12px 14px !important;
+        border-radius: 16px !important;
+    }
+
+    .cap-icon {
+        width: 32px !important;
+        height: 32px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .cap-icon svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    .cap-title {
+        font-size: 12.5px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .cap-desc {
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .cap-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ==========================================================================
+   WORKFLOW PAGE OVERRIDES (MOBILE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .workflow-screen {
+        display: none !important;
+    }
+
+    .agent-bubble {
+        display: none !important;
+    }
+
+    .overlay {
+        position: fixed !important;
+        inset: 0 !important;
+        background: #FFFFFF !important;
+        backdrop-filter: none !important;
+        padding: 0 !important;
+        z-index: 100 !important;
+        display: flex !important;
+        height: calc(100vh - 56px - 60px) !important; /* height minus top header and bottom nav bar */
+        top: 56px !important;
+    }
+
+    .modal {
+        width: 100% !important;
+        height: 100% !important;
+        max-height: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .modal-header {
+        padding: 12px 16px !important;
+        background: #FFFFFF !important;
+    }
+
+    .header-avatar {
+        width: 32px !important;
+        height: 32px !important;
+    }
+
+    .header-name {
+        font-size: 13px !important;
+    }
+
+    .header-badge {
+        font-size: 8px !important;
+        padding: 1px 7px !important;
+    }
+
+    .header-sub {
+        font-size: 10px !important;
+    }
+
+    .workwise-label {
+        display: none !important; /* Hide to save horizontal space */
+    }
+
+    .icon-btn.close-btn {
+        width: 32px !important;
+        height: 32px !important;
+        background: #F1F5F9 !important;
+        border-radius: 50% !important;
+    }
+
+    /* Landing State */
+    .landing-hero {
+        padding: 24px 16px 12px !important;
+        gap: 8px !important;
+    }
+
+    .landing-avatar {
+        width: 70px !important;
+    }
+
+    .landing-name {
+        font-size: 17px !important;
+    }
+
+    .landing-badge {
+        font-size: 9px !important;
+        padding: 2px 10px !important;
+    }
+
+    .input-wrap {
+        padding: 4px 16px 0 !important;
+    }
+
+    .input-bar {
+        padding: 6px 6px 6px 16px !important;
+        border-radius: 16px !important;
+    }
+
+    .input-bar input {
+        font-size: 13.5px !important;
+    }
+
+    .send-btn {
+        width: 40px !important;
+        height: 40px !important;
+        border-radius: 11px !important;
+        box-shadow: 0 4px 10px rgba(91, 19, 236, 0.2) !important;
+    }
+
+    .send-btn svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    .prompt-chips {
+        padding: 12px 16px 6px !important;
+        gap: 6px !important;
+    }
+
+    .chip {
+        padding: 6px 12px !important;
+        font-size: 11px !important;
+        border-radius: 10px !important;
+    }
+
+    .capabilities-section {
+        padding: 16px 16px 24px !important;
+    }
+
+    .cap-cards {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 8px !important;
+    }
+
+    .cap-card {
+        padding: 12px !important;
+        border-radius: 14px !important;
+    }
+
+    .cap-icon {
+        width: 32px !important;
+        height: 32px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .cap-icon svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
+
+    .cap-title {
+        font-size: 12px !important;
+    }
+
+    .cap-desc {
+        font-size: 10px !important;
+        line-height: 1.4 !important;
+    }
+
+    /* Output State */
+    .msg-row {
+        padding: 16px 16px 10px !important;
+    }
+
+    .user-bubble {
+        max-width: 75% !important;
+        font-size: 12px !important;
+        padding: 10px 14px !important;
+    }
+
+    .user-avatar {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 10px !important;
+    }
+
+    .output-scroll {
+        padding: 0 16px 16px !important;
+    }
+
+    .jd-card {
+        border-radius: 14px !important;
+    }
+
+    .jd-header {
+        padding: 12px 14px !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .jd-title {
+        font-size: 12.5px !important;
+    }
+
+    .jd-primary-btn {
+        padding: 6px 12px !important;
+        font-size: 11.5px !important;
+        border-radius: 8px !important;
+    }
+
+    .jd-icon-btn {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    .jd-body-wrap {
+        padding: 14px 14px 4px !important;
+    }
+
+    .jd-role-title {
+        font-size: 16px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .jd-meta {
+        font-size: 11px !important;
+        margin-bottom: 12px !important;
+        gap: 4px 6px !important;
+    }
+
+    .jd-desc {
+        font-size: 12px !important;
+        line-height: 1.6 !important;
+        margin-bottom: 14px !important;
+    }
+
+    .jd-tags {
+        gap: 6px !important;
+        margin-bottom: 16px !important;
+    }
+
+    .jd-tag {
+        padding: 4px 10px !important;
+        font-size: 11px !important;
+    }
+
+    .extend-wrap {
+        padding: 0 14px 14px !important;
+    }
+
+    .extend-cards {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 8px !important;
+    }
+
+    .ext-card {
+        padding: 10px !important;
+        border-radius: 12px !important;
+    }
+
+    .ext-icon {
+        width: 30px !important;
+        height: 30px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .ext-icon svg {
+        width: 14px !important;
+        height: 14px !important;
+    }
+
+    .ext-title {
+        font-size: 11px !important;
+    }
+
+    .ext-desc {
+        font-size: 9.5px !important;
+        line-height: 1.4 !important;
+    }
+
+    .output-input-row {
+        padding: 10px 16px 16px !important;
+    }
+
+    .output-input-bar {
+        padding: 6px 6px 6px 14px !important;
+        border-radius: 14px !important;
+    }
+
+    .output-input-bar input {
+        font-size: 13px !important;
+    }
+
+    .send-sm {
+        width: 34px !important;
+        height: 34px !important;
+        border-radius: 9px !important;
+    }
+
+    .send-sm svg {
+        width: 14px !important;
+        height: 14px !important;
+    }
+
+    /* Sub-overlay sub-modal */
+    .sub-overlay {
+        padding: 16px !important;
+    }
+
+    .act-modal {
+        width: 100% !important;
+        border-radius: 16px !important;
+    }
+
+    .act-header {
+        padding: 12px 16px !important;
+    }
+
+    .act-title {
+        font-size: 14px !important;
+    }
+
+    .summary-card {
+        padding: 12px !important;
+        border-radius: 12px !important;
+    }
+
+    .summary-name {
+        font-size: 13px !important;
+    }
+
+    .ai-pill {
+        font-size: 9px !important;
+        padding: 1px 7px !important;
+    }
+
+    .s-meta-item {
+        font-size: 10.5px !important;
+    }
+
+    .radio-list {
+        gap: 8px !important;
+    }
+
+    .radio-opt {
+        padding: 10px 12px !important;
+        border-radius: 12px !important;
+    }
+
+    .radio-t {
+        font-size: 13px !important;
+    }
+
+    .radio-s {
+        font-size: 11px !important;
+    }
+
+    .act-footer {
+        padding: 12px 16px !important;
+    }
+}
+
+
+
+
+
